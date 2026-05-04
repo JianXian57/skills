@@ -1,0 +1,15 @@
+# Local archives and binary backups
+archives/
+*.zip
+*.7z
+*.rar
+
+# Python/runtime noise
+__pycache__/
+*.py[cod]
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
